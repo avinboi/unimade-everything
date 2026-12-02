@@ -154,8 +154,18 @@ The submitted CP3 files stay as submitted. CP4 must explain these changes (the b
   - Pass Plus also includes **2 numbered mesh laundry bags** (one for whites, one for colours), given once when a student first joins Plus. One-time cost ~₹100–150 per new Plus member (estimate, no quote yet).
   - Below the S16 65% gate, so it's framed as the retention product. Uptake rates are still to be set in the CP4 model.
 
-### CP4 (due 27 Nov 2026), not started
-Brief: `06-course-material/CP4_brief.pdf`. It must reuse the CP3 paid split: **Meta ₹2,000 = cold ₹1,400 + retarget ₹600**; **Google ₹2,000 = laundry ₹1,400 + tiffin/cleaning ₹600**. CP4 does not allow mocked-up screenshots, so it needs real ones.
+### CP4 (submitted 27 Nov 2026): `Unimade_Checkpoint4_SUBMIT.pdf` in this folder (32 pages)
+Brief: `06-course-material/CP4_brief.pdf`. What the submitted CP4 says (changes vs CP3 are listed on its p.14):
+- **Pre-launch pilot from 28 Nov.** Pickups start in December, so ads collect **pre-bookings**, not orders (partner laundries not signed yet).
+- **Meta:** objective **Leads** (chat on Instagram/Messenger with @_unimade), not Traffic (no pre-book form on the site yet). Ad set A cold (MU campus + 2 km, 17-24) ₹200/day x 6 = ₹1,200 from 28 Nov; ad set B warm (Instagram/Page engagers, 30 days) ₹80/day x 6 = ₹480 from 30 Nov; ₹300 kept for 18% GST. ₹1,999.99 prepaid funds. Real ad account ID 1481396280637840 (business portfolio _unimade). The screenshotted draft still showed ₹800/day with no end date; CP4 promised to fix it before publishing.
+- **Google:** one Search campaign, ₹130/day x 14 = ₹1,820, starts once the pre-book page (unimade.vercel.app/prebook) is live; 70/30 laundry vs tiffin+cleaning held as a daily-checked target. Google screenshots (G1-G4) and M3 were NOT in the submission.
+- **Creatives:** C1 "It's Sunday. The pile won." (cold), C2 "You study. We wash." first 2 kg free (warm), C3 "same jeans since monday?" (swap-in), plus an 8-headline Google RSA.
+- **Brand promise:** "Get your Sunday back." The pain is time, not money.
+- **Attribution:** Meta 7-day click, Google last click; the pre-book list (name, hostel/PG, date, source) is the "moment of truth". North star: **repeat pickups per week**.
+- **Simulated:** 56 pre-bookings, 16 first paid orders, Meta CAC ₹168, Google CAC ₹303, break-even ROAS 3.83, LTV ₹809, LTV:CAC 9.7 overall.
+- **Retention lever (S20):** fixed weekly laundry slot + "Same slot next week? Reply 1." WhatsApp rebook; watch % placing a 2nd order within 14 days (target 50%).
+- **GTM deck:** 10 slides, 90-day budget ₹30,000 = TOFU 52% / MOFU 11% / BOFU 37%; new referral "Give 2 kg, get 2 kg"; campus creators (6 nano, paid in Pass + ₹500).
+- **S22:** no peer scorecard; a team self-review instead (19/30, lowest = financial projections). **Commitment:** replace simulated numbers with real pilot numbers before the **Final Pitch on 4 Dec**; final deck due **2 Dec 11:59 PM**; cut the pitch to 7 slides / 5 minutes.
 
 ---
 

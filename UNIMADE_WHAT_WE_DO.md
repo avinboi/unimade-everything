@@ -45,6 +45,13 @@ Credits last **one month from the purchase date** (bought 14 Dec, resets 14 Jan)
 - Holiday pause
 - Clinic and pharmacy discounts
 
+## 2b. Growth and retention mechanics (from CP4, 27 Nov)
+- **Pre-booking** before launch: students message us on Instagram/WhatsApp to save their free first 2 kg; pickups start in December.
+- **Referral:** "Give 2 kg, get 2 kg".
+- **Fixed weekly laundry slot** (e.g. Monday or Thursday) + one-tap WhatsApp rebook after every order ("Same slot next week? Reply 1.").
+- **Campus creators:** 6 nano creators paid in barter (a Pass + ₹500), each with their own code.
+- Campaign lines: "Get your Sunday back.", "You study. We wash.", "It's Sunday. The pile won.", "same jeans since monday?"
+
 ## 3. Deals and partners (free to Unimade now, paid later)
 - **Restaurants near college: in-store discount.** The student shows their Unimade pass (WhatsApp message or app screen) at the counter for ~10–15% off. Tracked with a per-student code or a QR code at the counter. No delivery needed.
 - **Packaged food brands: discount on the brand's own website.** Use **unique single-use codes**, not one public code. The brand gives a batch (e.g. 500); Unimade sends one per pass holder on WhatsApp. Reason: a public code like "UNIMADE15" leaks to coupon sites, non-students use it, the brand loses interest and the pass loses value. Brands usually pay 5–15% commission per sale made with a code.
